@@ -8,7 +8,7 @@ name: pyrite
 description: "Personal Fedora Atomic image based on Universal Blue, with Pantheon DE."
 
 base-image: ghcr.io/ublue-os/base-main
-image-version: 44
+image-version: 45
 
 modules:
 
@@ -32,8 +32,8 @@ modules:
       ID: aspenblue-pyrite
       ID_LIKE: fedora
       NAME: "Aspenblue Pyrite"
-      PRETTY_NAME: "Aspenblue Pyrite 44 (Universal Blue)"
-      VERSION: "44"
+      PRETTY_NAME: "Aspenblue Pyrite 45 (Universal Blue)"
+      VERSION: "45"
       DEFAULT_HOSTNAME: pyrite
       #VARIANT: ""
       #VARIANT_ID: 
