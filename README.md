@@ -8,7 +8,7 @@
 
 A Fedora Atomic image with Pantheon DE and Elementary apps.
 
-This image is based on [Fedora Atomic](https://fedoraproject.org/atomic-desktops/) 44 and [Universal Blue](https://universal-blue.org/) and made with [BlueBuild](https://blue-build.org/).  [https://github.com/fuwaflow/usagi/](https://github.com/fuwaflow/usagi/) was used  as a reference. 
+This image is based on [Fedora Atomic](https://fedoraproject.org/atomic-desktops/) 45 + [Universal Blue](https://universal-blue.org/) and made with [BlueBuild](https://blue-build.org/).  [https://github.com/fuwaflow/usagi/](https://github.com/fuwaflow/usagi/) was used  as a reference. 
 
 Changes from Universal Blue base image and common Elementary images:
 - [added] Pantheon Tweaks flatpak,
